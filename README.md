@@ -29,4 +29,4 @@ I direct AI coding agents under an adversarial verification regime: contract tes
 
 ## 📫 Reach me
 
-Open to LLM reliability and agent-infrastructure work · [Upwork](https://www.upwork.com/freelancers/~01a75f6d11d410ecec)
+Open to LLM reliability and agent-infrastructure work — reach me here on GitHub.
