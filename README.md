@@ -25,7 +25,7 @@ I direct AI coding agents under an adversarial verification regime: contract tes
 
 **LLM systems:** local-first (Ollama, llama.cpp-class small models), OpenAI-compatible APIs, RAG & embeddings, deterministic eval harnesses, MCP · **Core:** Python (stdlib-first — every published package has zero runtime dependencies), SQLite, pytest + hypothesis, GitHub Actions
 
-**The decade before LLMs:** full-stack web — React/Next.js, Angular, Node/NestJS, Python/FastAPI, Postgres/MongoDB, Docker/K8s, AWS/GCP/Azure. I still build the web parts when a system needs a face.
+**Before LLMs:** full-stack web — React/Next.js, Angular, Node/NestJS, Python/FastAPI, Postgres/MongoDB, Docker/K8s, AWS/GCP/Azure. I still build the web parts when a system needs a face.
 
 ## 📫 Reach me
 
