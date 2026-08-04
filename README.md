@@ -12,7 +12,7 @@ Most LLM failures aren't intelligence failures, they're **honesty failures**: th
 |---|---|---|
 | **[dummybot](https://github.com/Sicatho/dummybot)** | what your pipeline **feeds the model** | A scripted LLM test double with prompt assertions — most real LLM bugs are *feed* bugs, and a return-only mock can't see them. Zero deps. `pip install dummybot` |
 | **[provenmap](https://github.com/Sicatho/provenmap)** | what deserves to be called **done** | A project map where DONE is computed from evidence, never filed — "connected" must be grep-proven, and agent-inflated progress has nowhere to hide. Zero deps. `pip install provenmap` |
-| **memvault** *(shipping this week)* | what your app actually **remembers** | Durable, provenanced memory for LLM apps: explicit gated writes, budgeted recall packets with receipts. The context window is a cache, not a database. |
+| **[memvault](https://github.com/Sicatho/memvault)** | what your app actually **remembers** | Durable, provenanced memory for LLM apps: explicit gated writes, typed memories with supersession, and budgeted recall packets with receipts. The context window is a cache, not a database. Zero deps. |
 | **honest-eval** *(in design)* | what an eval result can honestly **claim** | Fair baselines, negative controls, ceiling tiers that are supposed to fail, and claim boundaries stamped into every report. |
 
 All of these are extracted from the internals of **Ticos** — a local-first LLM runtime I'm building around a deliberately small frozen model, where every run must end in an answer, a receipt-cited refusal, or a typed fault. Silence is structurally impossible. It goes public when it's ready; the tools ship as they earn it.
