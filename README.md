@@ -1,4 +1,4 @@
-# Golden Bind
+# [![Golden Bind](assets/golden-bind-banner.webp)](https://goldenbind.com/)
 
 I'm building [Golden Bind](https://goldenbind.com/), a free place to read books, write your own, and talk to other readers.
 
